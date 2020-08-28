@@ -1,0 +1,1 @@
+Welcome to the Sardonyx wiki! This wiki serves as documentation for the Sardonyx programming language. Note that the standard library will not be documented here; for that see the [SardonyxStd wiki](https://github.com/SardonyxLang/SardonyxStd/wiki).
