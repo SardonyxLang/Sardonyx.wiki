@@ -51,3 +51,16 @@ object A(n) {
 }
 ```
 This would make all instances of `A` evaluate to falsy, rather than truthy. Like `__as_str`, `__as_bool` should take no arguments and return a boolean. 
+
+## Calling
+
+It is quite simple to make an object callable. You have to define two properties: `__arity`, the number of arguments the object should take, and `__call`, a function taking that many arguments. For example:
+```
+object A(n) {
+    # SNIP
+    __arity = 2
+    fn __call(a, b) {
+        ...
+    }
+}
+```
