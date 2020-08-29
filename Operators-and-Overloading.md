@@ -1,5 +1,3 @@
-# Operators and Overloading
-
 Several operators are provided: `+`, `-`, `*`, and `/` function as normal. `%` and `^` represent modulus and exponentiation, respectively. `<`, `>`, `<=`, `>=`, `==`, and `!=` behave as normal.
 Objects can overload these operators using several functions:
 
